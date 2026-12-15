@@ -1,0 +1,2364 @@
+{
+  "meta": {
+    "judul": "Dashboard Kelayakan Sarana Prasarana dan SDM Sekolah Dasar per Provinsi",
+    "tahun_ajaran": "2023/2024",
+    "sumber": "Pastika (2024), Dataset Pendidikan SD Indonesia 2023-2024, Kaggle, dari Portal Data Kemendikbudristek",
+    "url_sumber": "https://www.kaggle.com/datasets/puanbeningpastika/dataset-pendidikan-sd-indonesia-2023-2024",
+    "jumlah_provinsi": 38,
+    "k": 3,
+    "random_state": 42,
+    "batas_siswa_guru": 20
+  },
+  "label_fitur": {
+    "P_RK_Baik": "Ruang kelas baik (%)",
+    "P_RK_RusakBerat": "Ruang kelas rusak berat (%)",
+    "Rasio_RK_Rombel": "Ruang kelas per rombel",
+    "P_Guru_S1": "Guru minimal S1 (%)",
+    "Rasio_Siswa_Guru": "Siswa per guru",
+    "APS_1000": "Putus sekolah per 1.000 siswa",
+    "AM_1000": "Mengulang per 1.000 siswa"
+  },
+  "arah_fitur": {
+    "P_RK_Baik": 1,
+    "P_RK_RusakBerat": -1,
+    "Rasio_RK_Rombel": 1,
+    "P_Guru_S1": 1,
+    "Rasio_Siswa_Guru": -1
+  },
+  "fitur_model": [
+    "P_RK_Baik",
+    "P_RK_RusakBerat",
+    "Rasio_RK_Rombel",
+    "P_Guru_S1",
+    "Rasio_Siswa_Guru"
+  ],
+  "fitur_pendukung": [
+    "APS_1000",
+    "AM_1000"
+  ],
+  "nasional": {
+    "P_RK_Baik": 40.7647,
+    "P_RK_RusakBerat": 10.5245,
+    "Rasio_RK_Rombel": 1.0064,
+    "P_Guru_S1": 96.8473,
+    "Rasio_Siswa_Guru": 14.8396,
+    "APS_1000": 1.8696,
+    "AM_1000": 4.605
+  },
+  "total_nasional": {
+    "sekolah": 148758,
+    "siswa": 24046922,
+    "guru_total": 1620461,
+    "guru_kurang_s1": 51089,
+    "rombel": 1142497,
+    "rk_total": 1149752,
+    "rk_baik": 468693,
+    "rk_rusak_ringan": 321772,
+    "rk_rusak_sedang": 238281,
+    "rk_rusak_berat": 121006,
+    "putus_sekolah": 44958,
+    "mengulang": 110736
+  },
+  "evaluasi_k": [
+    {
+      "k": 2,
+      "inertia": 126.4268,
+      "silhouette": 0.5344,
+      "dbi": 0.7521,
+      "ukuran_cluster": "35, 3",
+      "cluster_terkecil": 3
+    },
+    {
+      "k": 3,
+      "inertia": 87.4056,
+      "silhouette": 0.3655,
+      "dbi": 0.9418,
+      "ukuran_cluster": "28, 7, 3",
+      "cluster_terkecil": 3
+    },
+    {
+      "k": 4,
+      "inertia": 69.8521,
+      "silhouette": 0.2656,
+      "dbi": 1.0393,
+      "ukuran_cluster": "22, 7, 6, 3",
+      "cluster_terkecil": 3
+    },
+    {
+      "k": 5,
+      "inertia": 58.8162,
+      "silhouette": 0.2418,
+      "dbi": 1.0365,
+      "ukuran_cluster": "16, 9, 6, 4, 3",
+      "cluster_terkecil": 3
+    },
+    {
+      "k": 6,
+      "inertia": 48.4102,
+      "silhouette": 0.2397,
+      "dbi": 0.9324,
+      "ukuran_cluster": "13, 10, 7, 5, 2, 1",
+      "cluster_terkecil": 1
+    }
+  ],
+  "uji_ketahanan_ari": 0.35,
+  "cluster": [
+    {
+      "label": "Prioritas Tinggi",
+      "warna": "#d93a3b",
+      "jumlah_provinsi": 3,
+      "anggota": [
+        "Papua Pegunungan",
+        "Papua Selatan",
+        "Papua Tengah"
+      ],
+      "rata_rata": {
+        "P_RK_Baik": 32.7942,
+        "P_RK_RusakBerat": 13.9596,
+        "Rasio_RK_Rombel": 0.8875,
+        "P_Guru_S1": 81.9109,
+        "Rasio_Siswa_Guru": 27.7935,
+        "APS_1000": 8.0691,
+        "AM_1000": 35.7362
+      },
+      "deskripsi": "Lemah di hampir semua indikator, terutama kualifikasi dan kecukupan guru serta kekurangan ruang kelas. Intervensi utama pemerataan dan peningkatan kualifikasi guru sekaligus pembangunan ruang kelas baru.",
+      "total_rk_rusak_berat": 1772,
+      "total_guru_kurang_s1": 2438,
+      "total_siswa": 378193
+    },
+    {
+      "label": "Perlu Perhatian",
+      "warna": "#e8a200",
+      "jumlah_provinsi": 28,
+      "anggota": [
+        "Sulawesi Barat",
+        "Papua",
+        "Maluku Utara",
+        "Maluku",
+        "Kalimantan Barat",
+        "Papua Barat Daya",
+        "Papua Barat",
+        "Sulawesi Tenggara",
+        "Sumatera Selatan",
+        "Lampung",
+        "Sulawesi Selatan",
+        "Kalimantan Utara",
+        "Jambi",
+        "Sulawesi Tengah",
+        "Riau",
+        "Nusa Tenggara Timur",
+        "Nusa Tenggara Barat",
+        "Sulawesi Utara",
+        "Jawa Tengah",
+        "Kepulauan Bangka Belitung",
+        "Kalimantan Tengah",
+        "Sumatera Barat",
+        "Aceh",
+        "Sumatera Utara",
+        "Jawa Timur",
+        "Kalimantan Selatan",
+        "Bengkulu",
+        "Gorontalo"
+      ],
+      "rata_rata": {
+        "P_RK_Baik": 37.9499,
+        "P_RK_RusakBerat": 12.1974,
+        "Rasio_RK_Rombel": 1.0305,
+        "P_Guru_S1": 95.4211,
+        "Rasio_Siswa_Guru": 12.6009,
+        "APS_1000": 2.8579,
+        "AM_1000": 8.46
+      },
+      "deskripsi": "SDM relatif cukup, tetapi kondisi ruang kelas di bawah rata-rata nasional. Intervensi utama rehabilitasi dan revitalisasi ruang kelas.",
+      "total_rk_rusak_berat": 97221,
+      "total_guru_kurang_s1": 39071,
+      "total_siswa": 15920633
+    },
+    {
+      "label": "Relatif Layak",
+      "warna": "#257de0",
+      "jumlah_provinsi": 7,
+      "anggota": [
+        "Jawa Barat",
+        "Banten",
+        "Kalimantan Timur",
+        "Kepulauan Riau",
+        "Bali",
+        "D.I. Yogyakarta",
+        "D.K.I. Jakarta"
+      ],
+      "rata_rata": {
+        "P_RK_Baik": 56.2714,
+        "P_RK_RusakBerat": 6.3445,
+        "Rasio_RK_Rombel": 0.9779,
+        "P_Guru_S1": 97.529,
+        "Rasio_Siswa_Guru": 17.2764,
+        "APS_1000": 1.1321,
+        "AM_1000": 2.0504
+      },
+      "deskripsi": "Kondisi ruang kelas terbaik. Catatan utamanya beban siswa per guru lebih tinggi dari nasional di wilayah padat, sehingga perlu penambahan guru.",
+      "total_rk_rusak_berat": 22013,
+      "total_guru_kurang_s1": 9580,
+      "total_siswa": 7748096
+    }
+  ],
+  "provinsi": [
+    {
+      "provinsi": "Prov. Papua Pegunungan",
+      "nama": "Papua Pegunungan",
+      "ibukota": "Wamena",
+      "lat": -4.0956,
+      "lon": 138.9442,
+      "cluster": "Prioritas Tinggi",
+      "IKI": 100.0,
+      "peringkat": 1,
+      "fokus": "Ruang kelas dan guru",
+      "indikator": {
+        "P_RK_Baik": 30.5607,
+        "P_RK_RusakBerat": 20.2734,
+        "Rasio_RK_Rombel": 0.8627,
+        "P_Guru_S1": 75.3786,
+        "Rasio_Siswa_Guru": 34.2367,
+        "APS_1000": 6.6208,
+        "AM_1000": 28.3808
+      },
+      "absolut": {
+        "sekolah": 665,
+        "siswa": 140165,
+        "guru_total": 4094,
+        "guru_kurang_s1": 1008,
+        "guru_s1": 3086,
+        "rombel": 5003,
+        "rk_total": 4316,
+        "rk_baik": 1319,
+        "rk_rusak_ringan": 1224,
+        "rk_rusak_sedang": 898,
+        "rk_rusak_berat": 875,
+        "putus_sekolah": 928,
+        "mengulang": 3978
+      },
+      "rekomendasi": [
+        {
+          "aspek": "Ruang kelas",
+          "jenis": "Rehabilitasi ruang kelas rusak berat",
+          "alasan": "20,3% ruang kelas rusak berat (nasional 10,5%)",
+          "kebutuhan": 875,
+          "satuan": "ruang kelas"
+        },
+        {
+          "aspek": "Ruang kelas",
+          "jenis": "Pembangunan ruang kelas baru",
+          "alasan": "Hanya 0,86 ruang kelas per rombel sehingga ada rombel tanpa ruang kelas sendiri",
+          "kebutuhan": 687,
+          "satuan": "ruang kelas"
+        },
+        {
+          "aspek": "Ruang kelas",
+          "jenis": "Perawatan ruang kelas rusak ringan dan sedang",
+          "alasan": "Ruang kelas baik 30,6% (nasional 40,8%)",
+          "kebutuhan": 2122,
+          "satuan": "ruang kelas"
+        },
+        {
+          "aspek": "Guru",
+          "jenis": "Peningkatan kualifikasi guru ke S1",
+          "alasan": "Guru minimal S1 75,4% (nasional 96,8%)",
+          "kebutuhan": 1008,
+          "satuan": "guru"
+        },
+        {
+          "aspek": "Guru",
+          "jenis": "Penambahan dan pemerataan guru",
+          "alasan": "34,2 siswa per guru (batas 20)",
+          "kebutuhan": 2915,
+          "satuan": "guru"
+        },
+        {
+          "aspek": "Siswa",
+          "jenis": "Pendampingan siswa rawan putus sekolah",
+          "alasan": "6,62 putus sekolah per 1.000 siswa (nasional 1,87)",
+          "kebutuhan": 928,
+          "satuan": "siswa"
+        }
+      ]
+    },
+    {
+      "provinsi": "Prov. Papua Selatan",
+      "nama": "Papua Selatan",
+      "ibukota": "Merauke",
+      "lat": -8.4932,
+      "lon": 140.4018,
+      "cluster": "Prioritas Tinggi",
+      "IKI": 63.7,
+      "peringkat": 2,
+      "fokus": "Ruang kelas dan guru",
+      "indikator": {
+        "P_RK_Baik": 30.2047,
+        "P_RK_RusakBerat": 14.8777,
+        "Rasio_RK_Rombel": 0.9218,
+        "P_Guru_S1": 86.2864,
+        "Rasio_Siswa_Guru": 21.2474,
+        "APS_1000": 9.8551,
+        "AM_1000": 52.6765
+      },
+      "absolut": {
+        "sekolah": 606,
+        "siswa": 94976,
+        "guru_total": 4470,
+        "guru_kurang_s1": 613,
+        "guru_s1": 3857,
+        "rombel": 4346,
+        "rk_total": 4006,
+        "rk_baik": 1210,
+        "rk_rusak_ringan": 1252,
+        "rk_rusak_sedang": 948,
+        "rk_rusak_berat": 596,
+        "putus_sekolah": 936,
+        "mengulang": 5003
+      },
+      "rekomendasi": [
+        {
+          "aspek": "Ruang kelas",
+          "jenis": "Rehabilitasi ruang kelas rusak berat",
+          "alasan": "14,9% ruang kelas rusak berat (nasional 10,5%)",
+          "kebutuhan": 596,
+          "satuan": "ruang kelas"
+        },
+        {
+          "aspek": "Ruang kelas",
+          "jenis": "Pembangunan ruang kelas baru",
+          "alasan": "Hanya 0,92 ruang kelas per rombel sehingga ada rombel tanpa ruang kelas sendiri",
+          "kebutuhan": 340,
+          "satuan": "ruang kelas"
+        },
+        {
+          "aspek": "Ruang kelas",
+          "jenis": "Perawatan ruang kelas rusak ringan dan sedang",
+          "alasan": "Ruang kelas baik 30,2% (nasional 40,8%)",
+          "kebutuhan": 2200,
+          "satuan": "ruang kelas"
+        },
+        {
+          "aspek": "Guru",
+          "jenis": "Peningkatan kualifikasi guru ke S1",
+          "alasan": "Guru minimal S1 86,3% (nasional 96,8%)",
+          "kebutuhan": 613,
+          "satuan": "guru"
+        },
+        {
+          "aspek": "Guru",
+          "jenis": "Penambahan dan pemerataan guru",
+          "alasan": "21,2 siswa per guru (batas 20)",
+          "kebutuhan": 279,
+          "satuan": "guru"
+        },
+        {
+          "aspek": "Siswa",
+          "jenis": "Pendampingan siswa rawan putus sekolah",
+          "alasan": "9,86 putus sekolah per 1.000 siswa (nasional 1,87)",
+          "kebutuhan": 936,
+          "satuan": "siswa"
+        }
+      ]
+    },
+    {
+      "provinsi": "Prov. Papua Tengah",
+      "nama": "Papua Tengah",
+      "ibukota": "Nabire",
+      "lat": -3.3667,
+      "lon": 135.4833,
+      "cluster": "Prioritas Tinggi",
+      "IKI": 63.2,
+      "peringkat": 3,
+      "fokus": "Ruang kelas dan guru",
+      "indikator": {
+        "P_RK_Baik": 37.6173,
+        "P_RK_RusakBerat": 6.7278,
+        "Rasio_RK_Rombel": 0.8781,
+        "P_Guru_S1": 84.0679,
+        "Rasio_Siswa_Guru": 27.8963,
+        "APS_1000": 7.7315,
+        "AM_1000": 26.1513
+      },
+      "absolut": {
+        "sekolah": 553,
+        "siswa": 143052,
+        "guru_total": 5128,
+        "guru_kurang_s1": 817,
+        "guru_s1": 4311,
+        "rombel": 5095,
+        "rk_total": 4474,
+        "rk_baik": 1683,
+        "rk_rusak_ringan": 1461,
+        "rk_rusak_sedang": 1029,
+        "rk_rusak_berat": 301,
+        "putus_sekolah": 1106,
+        "mengulang": 3741
+      },
+      "rekomendasi": [
+        {
+          "aspek": "Ruang kelas",
+          "jenis": "Pembangunan ruang kelas baru",
+          "alasan": "Hanya 0,88 ruang kelas per rombel sehingga ada rombel tanpa ruang kelas sendiri",
+          "kebutuhan": 621,
+          "satuan": "ruang kelas"
+        },
+        {
+          "aspek": "Ruang kelas",
+          "jenis": "Perawatan ruang kelas rusak ringan dan sedang",
+          "alasan": "Ruang kelas baik 37,6% (nasional 40,8%)",
+          "kebutuhan": 2490,
+          "satuan": "ruang kelas"
+        },
+        {
+          "aspek": "Guru",
+          "jenis": "Peningkatan kualifikasi guru ke S1",
+          "alasan": "Guru minimal S1 84,1% (nasional 96,8%)",
+          "kebutuhan": 817,
+          "satuan": "guru"
+        },
+        {
+          "aspek": "Guru",
+          "jenis": "Penambahan dan pemerataan guru",
+          "alasan": "27,9 siswa per guru (batas 20)",
+          "kebutuhan": 2025,
+          "satuan": "guru"
+        },
+        {
+          "aspek": "Siswa",
+          "jenis": "Pendampingan siswa rawan putus sekolah",
+          "alasan": "7,73 putus sekolah per 1.000 siswa (nasional 1,87)",
+          "kebutuhan": 1106,
+          "satuan": "siswa"
+        }
+      ]
+    },
+    {
+      "provinsi": "Prov. Sulawesi Barat",
+      "nama": "Sulawesi Barat",
+      "ibukota": "Mamuju",
+      "lat": -2.6748,
+      "lon": 118.8885,
+      "cluster": "Perlu Perhatian",
+      "IKI": 47.2,
+      "peringkat": 4,
+      "fokus": "Ruang kelas dan guru",
+      "indikator": {
+        "P_RK_Baik": 27.8651,
+        "P_RK_RusakBerat": 22.2813,
+        "Rasio_RK_Rombel": 1.0206,
+        "P_Guru_S1": 92.6593,
+        "Rasio_Siswa_Guru": 10.1538,
+        "APS_1000": 3.5659,
+        "AM_1000": 7.6204
+      },
+      "absolut": {
+        "sekolah": 1329,
+        "siswa": 143300,
+        "guru_total": 14113,
+        "guru_kurang_s1": 1036,
+        "guru_s1": 13077,
+        "rombel": 9037,
+        "rk_total": 9223,
+        "rk_baik": 2570,
+        "rk_rusak_ringan": 2065,
+        "rk_rusak_sedang": 2533,
+        "rk_rusak_berat": 2055,
+        "putus_sekolah": 511,
+        "mengulang": 1092
+      },
+      "rekomendasi": [
+        {
+          "aspek": "Ruang kelas",
+          "jenis": "Rehabilitasi ruang kelas rusak berat",
+          "alasan": "22,3% ruang kelas rusak berat (nasional 10,5%)",
+          "kebutuhan": 2055,
+          "satuan": "ruang kelas"
+        },
+        {
+          "aspek": "Ruang kelas",
+          "jenis": "Perawatan ruang kelas rusak ringan dan sedang",
+          "alasan": "Ruang kelas baik 27,9% (nasional 40,8%)",
+          "kebutuhan": 4598,
+          "satuan": "ruang kelas"
+        },
+        {
+          "aspek": "Guru",
+          "jenis": "Peningkatan kualifikasi guru ke S1",
+          "alasan": "Guru minimal S1 92,7% (nasional 96,8%)",
+          "kebutuhan": 1036,
+          "satuan": "guru"
+        },
+        {
+          "aspek": "Siswa",
+          "jenis": "Pendampingan siswa rawan putus sekolah",
+          "alasan": "3,57 putus sekolah per 1.000 siswa (nasional 1,87)",
+          "kebutuhan": 511,
+          "satuan": "siswa"
+        }
+      ]
+    },
+    {
+      "provinsi": "Prov. Papua",
+      "nama": "Papua",
+      "ibukota": "Jayapura",
+      "lat": -2.5337,
+      "lon": 140.7181,
+      "cluster": "Perlu Perhatian",
+      "IKI": 45.5,
+      "peringkat": 5,
+      "fokus": "Ruang kelas dan guru",
+      "indikator": {
+        "P_RK_Baik": 33.1464,
+        "P_RK_RusakBerat": 14.3799,
+        "Rasio_RK_Rombel": 1.0055,
+        "P_Guru_S1": 89.1273,
+        "Rasio_Siswa_Guru": 15.2867,
+        "APS_1000": 5.5719,
+        "AM_1000": 13.7372
+      },
+      "absolut": {
+        "sekolah": 831,
+        "siswa": 116836,
+        "guru_total": 7643,
+        "guru_kurang_s1": 831,
+        "guru_s1": 6812,
+        "rombel": 6031,
+        "rk_total": 6064,
+        "rk_baik": 2010,
+        "rk_rusak_ringan": 1358,
+        "rk_rusak_sedang": 1824,
+        "rk_rusak_berat": 872,
+        "putus_sekolah": 651,
+        "mengulang": 1605
+      },
+      "rekomendasi": [
+        {
+          "aspek": "Ruang kelas",
+          "jenis": "Rehabilitasi ruang kelas rusak berat",
+          "alasan": "14,4% ruang kelas rusak berat (nasional 10,5%)",
+          "kebutuhan": 872,
+          "satuan": "ruang kelas"
+        },
+        {
+          "aspek": "Ruang kelas",
+          "jenis": "Perawatan ruang kelas rusak ringan dan sedang",
+          "alasan": "Ruang kelas baik 33,1% (nasional 40,8%)",
+          "kebutuhan": 3182,
+          "satuan": "ruang kelas"
+        },
+        {
+          "aspek": "Guru",
+          "jenis": "Peningkatan kualifikasi guru ke S1",
+          "alasan": "Guru minimal S1 89,1% (nasional 96,8%)",
+          "kebutuhan": 831,
+          "satuan": "guru"
+        },
+        {
+          "aspek": "Siswa",
+          "jenis": "Pendampingan siswa rawan putus sekolah",
+          "alasan": "5,57 putus sekolah per 1.000 siswa (nasional 1,87)",
+          "kebutuhan": 651,
+          "satuan": "siswa"
+        }
+      ]
+    },
+    {
+      "provinsi": "Prov. Jawa Barat",
+      "nama": "Jawa Barat",
+      "ibukota": "Bandung",
+      "lat": -6.9175,
+      "lon": 107.6191,
+      "cluster": "Relatif Layak",
+      "IKI": 41.5,
+      "peringkat": 6,
+      "fokus": "Ruang kelas dan guru",
+      "indikator": {
+        "P_RK_Baik": 38.5891,
+        "P_RK_RusakBerat": 9.3229,
+        "Rasio_RK_Rombel": 0.91,
+        "P_Guru_S1": 97.6631,
+        "Rasio_Siswa_Guru": 20.9432,
+        "APS_1000": 1.2647,
+        "AM_1000": 1.0648
+      },
+      "absolut": {
+        "sekolah": 19553,
+        "siswa": 4487262,
+        "guru_total": 214259,
+        "guru_kurang_s1": 5007,
+        "guru_s1": 209252,
+        "rombel": 169704,
+        "rk_total": 154427,
+        "rk_baik": 59592,
+        "rk_rusak_ringan": 46006,
+        "rk_rusak_sedang": 34432,
+        "rk_rusak_berat": 14397,
+        "putus_sekolah": 5675,
+        "mengulang": 4778
+      },
+      "rekomendasi": [
+        {
+          "aspek": "Ruang kelas",
+          "jenis": "Pembangunan ruang kelas baru",
+          "alasan": "Hanya 0,91 ruang kelas per rombel sehingga ada rombel tanpa ruang kelas sendiri",
+          "kebutuhan": 15277,
+          "satuan": "ruang kelas"
+        },
+        {
+          "aspek": "Ruang kelas",
+          "jenis": "Perawatan ruang kelas rusak ringan dan sedang",
+          "alasan": "Ruang kelas baik 38,6% (nasional 40,8%)",
+          "kebutuhan": 80438,
+          "satuan": "ruang kelas"
+        },
+        {
+          "aspek": "Guru",
+          "jenis": "Penambahan dan pemerataan guru",
+          "alasan": "20,9 siswa per guru (batas 20)",
+          "kebutuhan": 10105,
+          "satuan": "guru"
+        }
+      ]
+    },
+    {
+      "provinsi": "Prov. Maluku Utara",
+      "nama": "Maluku Utara",
+      "ibukota": "Sofifi",
+      "lat": 0.7333,
+      "lon": 127.5667,
+      "cluster": "Perlu Perhatian",
+      "IKI": 40.4,
+      "peringkat": 7,
+      "fokus": "Ruang kelas dan guru",
+      "indikator": {
+        "P_RK_Baik": 28.5875,
+        "P_RK_RusakBerat": 14.26,
+        "Rasio_RK_Rombel": 1.0494,
+        "P_Guru_S1": 88.4527,
+        "Rasio_Siswa_Guru": 11.1246,
+        "APS_1000": 4.4637,
+        "AM_1000": 7.978
+      },
+      "absolut": {
+        "sekolah": 1317,
+        "siswa": 141138,
+        "guru_total": 12687,
+        "guru_kurang_s1": 1465,
+        "guru_s1": 11222,
+        "rombel": 8480,
+        "rk_total": 8899,
+        "rk_baik": 2544,
+        "rk_rusak_ringan": 2167,
+        "rk_rusak_sedang": 2919,
+        "rk_rusak_berat": 1269,
+        "putus_sekolah": 630,
+        "mengulang": 1126
+      },
+      "rekomendasi": [
+        {
+          "aspek": "Ruang kelas",
+          "jenis": "Rehabilitasi ruang kelas rusak berat",
+          "alasan": "14,3% ruang kelas rusak berat (nasional 10,5%)",
+          "kebutuhan": 1269,
+          "satuan": "ruang kelas"
+        },
+        {
+          "aspek": "Ruang kelas",
+          "jenis": "Perawatan ruang kelas rusak ringan dan sedang",
+          "alasan": "Ruang kelas baik 28,6% (nasional 40,8%)",
+          "kebutuhan": 5086,
+          "satuan": "ruang kelas"
+        },
+        {
+          "aspek": "Guru",
+          "jenis": "Peningkatan kualifikasi guru ke S1",
+          "alasan": "Guru minimal S1 88,5% (nasional 96,8%)",
+          "kebutuhan": 1465,
+          "satuan": "guru"
+        },
+        {
+          "aspek": "Siswa",
+          "jenis": "Pendampingan siswa rawan putus sekolah",
+          "alasan": "4,46 putus sekolah per 1.000 siswa (nasional 1,87)",
+          "kebutuhan": 630,
+          "satuan": "siswa"
+        }
+      ]
+    },
+    {
+      "provinsi": "Prov. Maluku",
+      "nama": "Maluku",
+      "ibukota": "Ambon",
+      "lat": -3.6954,
+      "lon": 128.1814,
+      "cluster": "Perlu Perhatian",
+      "IKI": 38.5,
+      "peringkat": 8,
+      "fokus": "Ruang kelas dan guru",
+      "indikator": {
+        "P_RK_Baik": 35.5895,
+        "P_RK_RusakBerat": 17.4696,
+        "Rasio_RK_Rombel": 1.0709,
+        "P_Guru_S1": 89.0044,
+        "Rasio_Siswa_Guru": 11.2669,
+        "APS_1000": 5.1985,
+        "AM_1000": 9.3389
+      },
+      "absolut": {
+        "sekolah": 1815,
+        "siswa": 206984,
+        "guru_total": 18371,
+        "guru_kurang_s1": 2020,
+        "guru_s1": 16351,
+        "rombel": 11920,
+        "rk_total": 12765,
+        "rk_baik": 4543,
+        "rk_rusak_ringan": 2456,
+        "rk_rusak_sedang": 3536,
+        "rk_rusak_berat": 2230,
+        "putus_sekolah": 1076,
+        "mengulang": 1933
+      },
+      "rekomendasi": [
+        {
+          "aspek": "Ruang kelas",
+          "jenis": "Rehabilitasi ruang kelas rusak berat",
+          "alasan": "17,5% ruang kelas rusak berat (nasional 10,5%)",
+          "kebutuhan": 2230,
+          "satuan": "ruang kelas"
+        },
+        {
+          "aspek": "Ruang kelas",
+          "jenis": "Perawatan ruang kelas rusak ringan dan sedang",
+          "alasan": "Ruang kelas baik 35,6% (nasional 40,8%)",
+          "kebutuhan": 5992,
+          "satuan": "ruang kelas"
+        },
+        {
+          "aspek": "Guru",
+          "jenis": "Peningkatan kualifikasi guru ke S1",
+          "alasan": "Guru minimal S1 89,0% (nasional 96,8%)",
+          "kebutuhan": 2020,
+          "satuan": "guru"
+        },
+        {
+          "aspek": "Siswa",
+          "jenis": "Pendampingan siswa rawan putus sekolah",
+          "alasan": "5,20 putus sekolah per 1.000 siswa (nasional 1,87)",
+          "kebutuhan": 1076,
+          "satuan": "siswa"
+        }
+      ]
+    },
+    {
+      "provinsi": "Prov. Kalimantan Barat",
+      "nama": "Kalimantan Barat",
+      "ibukota": "Pontianak",
+      "lat": -0.0263,
+      "lon": 109.3425,
+      "cluster": "Perlu Perhatian",
+      "IKI": 36.9,
+      "peringkat": 9,
+      "fokus": "Ruang kelas dan guru",
+      "indikator": {
+        "P_RK_Baik": 35.3779,
+        "P_RK_RusakBerat": 13.2919,
+        "Rasio_RK_Rombel": 0.9818,
+        "P_Guru_S1": 95.635,
+        "Rasio_Siswa_Guru": 14.0391,
+        "APS_1000": 2.3509,
+        "AM_1000": 17.403
+      },
+      "absolut": {
+        "sekolah": 4447,
+        "siswa": 563178,
+        "guru_total": 40115,
+        "guru_kurang_s1": 1751,
+        "guru_s1": 38364,
+        "rombel": 31317,
+        "rk_total": 30748,
+        "rk_baik": 10878,
+        "rk_rusak_ringan": 8540,
+        "rk_rusak_sedang": 7243,
+        "rk_rusak_berat": 4087,
+        "putus_sekolah": 1324,
+        "mengulang": 9801
+      },
+      "rekomendasi": [
+        {
+          "aspek": "Ruang kelas",
+          "jenis": "Rehabilitasi ruang kelas rusak berat",
+          "alasan": "13,3% ruang kelas rusak berat (nasional 10,5%)",
+          "kebutuhan": 4087,
+          "satuan": "ruang kelas"
+        },
+        {
+          "aspek": "Ruang kelas",
+          "jenis": "Pembangunan ruang kelas baru",
+          "alasan": "Hanya 0,98 ruang kelas per rombel sehingga ada rombel tanpa ruang kelas sendiri",
+          "kebutuhan": 569,
+          "satuan": "ruang kelas"
+        },
+        {
+          "aspek": "Ruang kelas",
+          "jenis": "Perawatan ruang kelas rusak ringan dan sedang",
+          "alasan": "Ruang kelas baik 35,4% (nasional 40,8%)",
+          "kebutuhan": 15783,
+          "satuan": "ruang kelas"
+        },
+        {
+          "aspek": "Guru",
+          "jenis": "Peningkatan kualifikasi guru ke S1",
+          "alasan": "Guru minimal S1 95,6% (nasional 96,8%)",
+          "kebutuhan": 1751,
+          "satuan": "guru"
+        },
+        {
+          "aspek": "Siswa",
+          "jenis": "Pendampingan siswa rawan putus sekolah",
+          "alasan": "2,35 putus sekolah per 1.000 siswa (nasional 1,87)",
+          "kebutuhan": 1324,
+          "satuan": "siswa"
+        }
+      ]
+    },
+    {
+      "provinsi": "Prov. Papua Barat Daya",
+      "nama": "Papua Barat Daya",
+      "ibukota": "Sorong",
+      "lat": -0.8762,
+      "lon": 131.2558,
+      "cluster": "Perlu Perhatian",
+      "IKI": 34.4,
+      "peringkat": 10,
+      "fokus": "Ruang kelas dan guru",
+      "indikator": {
+        "P_RK_Baik": 39.9892,
+        "P_RK_RusakBerat": 13.716,
+        "Rasio_RK_Rombel": 0.9727,
+        "P_Guru_S1": 94.6274,
+        "Rasio_Siswa_Guru": 11.5977,
+        "APS_1000": 5.5457,
+        "AM_1000": 22.3654
+      },
+      "absolut": {
+        "sekolah": 547,
+        "siswa": 60227,
+        "guru_total": 5193,
+        "guru_kurang_s1": 279,
+        "guru_s1": 4914,
+        "rombel": 3815,
+        "rk_total": 3711,
+        "rk_baik": 1484,
+        "rk_rusak_ringan": 1006,
+        "rk_rusak_sedang": 712,
+        "rk_rusak_berat": 509,
+        "putus_sekolah": 334,
+        "mengulang": 1347
+      },
+      "rekomendasi": [
+        {
+          "aspek": "Ruang kelas",
+          "jenis": "Rehabilitasi ruang kelas rusak berat",
+          "alasan": "13,7% ruang kelas rusak berat (nasional 10,5%)",
+          "kebutuhan": 509,
+          "satuan": "ruang kelas"
+        },
+        {
+          "aspek": "Ruang kelas",
+          "jenis": "Pembangunan ruang kelas baru",
+          "alasan": "Hanya 0,97 ruang kelas per rombel sehingga ada rombel tanpa ruang kelas sendiri",
+          "kebutuhan": 104,
+          "satuan": "ruang kelas"
+        },
+        {
+          "aspek": "Ruang kelas",
+          "jenis": "Perawatan ruang kelas rusak ringan dan sedang",
+          "alasan": "Ruang kelas baik 40,0% (nasional 40,8%)",
+          "kebutuhan": 1718,
+          "satuan": "ruang kelas"
+        },
+        {
+          "aspek": "Guru",
+          "jenis": "Peningkatan kualifikasi guru ke S1",
+          "alasan": "Guru minimal S1 94,6% (nasional 96,8%)",
+          "kebutuhan": 279,
+          "satuan": "guru"
+        },
+        {
+          "aspek": "Siswa",
+          "jenis": "Pendampingan siswa rawan putus sekolah",
+          "alasan": "5,55 putus sekolah per 1.000 siswa (nasional 1,87)",
+          "kebutuhan": 334,
+          "satuan": "siswa"
+        }
+      ]
+    },
+    {
+      "provinsi": "Prov. Papua Barat",
+      "nama": "Papua Barat",
+      "ibukota": "Manokwari",
+      "lat": -0.8615,
+      "lon": 134.062,
+      "cluster": "Perlu Perhatian",
+      "IKI": 34.2,
+      "peringkat": 11,
+      "fokus": "Ruang kelas dan guru",
+      "indikator": {
+        "P_RK_Baik": 42.2989,
+        "P_RK_RusakBerat": 8.659,
+        "Rasio_RK_Rombel": 0.9652,
+        "P_Guru_S1": 90.1805,
+        "Rasio_Siswa_Guru": 13.2161,
+        "APS_1000": 6.6075,
+        "AM_1000": 28.5627
+      },
+      "absolut": {
+        "sekolah": 569,
+        "siswa": 71737,
+        "guru_total": 5428,
+        "guru_kurang_s1": 533,
+        "guru_s1": 4895,
+        "rombel": 4056,
+        "rk_total": 3915,
+        "rk_baik": 1656,
+        "rk_rusak_ringan": 1183,
+        "rk_rusak_sedang": 737,
+        "rk_rusak_berat": 339,
+        "putus_sekolah": 474,
+        "mengulang": 2049
+      },
+      "rekomendasi": [
+        {
+          "aspek": "Ruang kelas",
+          "jenis": "Pembangunan ruang kelas baru",
+          "alasan": "Hanya 0,97 ruang kelas per rombel sehingga ada rombel tanpa ruang kelas sendiri",
+          "kebutuhan": 141,
+          "satuan": "ruang kelas"
+        },
+        {
+          "aspek": "Guru",
+          "jenis": "Peningkatan kualifikasi guru ke S1",
+          "alasan": "Guru minimal S1 90,2% (nasional 96,8%)",
+          "kebutuhan": 533,
+          "satuan": "guru"
+        },
+        {
+          "aspek": "Siswa",
+          "jenis": "Pendampingan siswa rawan putus sekolah",
+          "alasan": "6,61 putus sekolah per 1.000 siswa (nasional 1,87)",
+          "kebutuhan": 474,
+          "satuan": "siswa"
+        }
+      ]
+    },
+    {
+      "provinsi": "Prov. Banten",
+      "nama": "Banten",
+      "ibukota": "Serang",
+      "lat": -6.12,
+      "lon": 106.1503,
+      "cluster": "Relatif Layak",
+      "IKI": 33.4,
+      "peringkat": 12,
+      "fokus": "Ruang kelas dan guru",
+      "indikator": {
+        "P_RK_Baik": 50.7643,
+        "P_RK_RusakBerat": 8.3983,
+        "Rasio_RK_Rombel": 0.9219,
+        "P_Guru_S1": 97.3269,
+        "Rasio_Siswa_Guru": 20.6212,
+        "APS_1000": 1.4783,
+        "AM_1000": 2.1198
+      },
+      "absolut": {
+        "sekolah": 4610,
+        "siswa": 1203432,
+        "guru_total": 58359,
+        "guru_kurang_s1": 1560,
+        "guru_s1": 56799,
+        "rombel": 44351,
+        "rk_total": 40889,
+        "rk_baik": 20757,
+        "rk_rusak_ringan": 10581,
+        "rk_rusak_sedang": 6117,
+        "rk_rusak_berat": 3434,
+        "putus_sekolah": 1779,
+        "mengulang": 2551
+      },
+      "rekomendasi": [
+        {
+          "aspek": "Ruang kelas",
+          "jenis": "Pembangunan ruang kelas baru",
+          "alasan": "Hanya 0,92 ruang kelas per rombel sehingga ada rombel tanpa ruang kelas sendiri",
+          "kebutuhan": 3462,
+          "satuan": "ruang kelas"
+        },
+        {
+          "aspek": "Guru",
+          "jenis": "Penambahan dan pemerataan guru",
+          "alasan": "20,6 siswa per guru (batas 20)",
+          "kebutuhan": 1813,
+          "satuan": "guru"
+        }
+      ]
+    },
+    {
+      "provinsi": "Prov. Sulawesi Tenggara",
+      "nama": "Sulawesi Tenggara",
+      "ibukota": "Kendari",
+      "lat": -3.9985,
+      "lon": 122.513,
+      "cluster": "Perlu Perhatian",
+      "IKI": 33.3,
+      "peringkat": 13,
+      "fokus": "Ruang kelas dan guru",
+      "indikator": {
+        "P_RK_Baik": 34.2359,
+        "P_RK_RusakBerat": 15.7787,
+        "Rasio_RK_Rombel": 1.0153,
+        "P_Guru_S1": 96.4008,
+        "Rasio_Siswa_Guru": 10.673,
+        "APS_1000": 2.6651,
+        "AM_1000": 5.5852
+      },
+      "absolut": {
+        "sekolah": 2347,
+        "siswa": 294170,
+        "guru_total": 27562,
+        "guru_kurang_s1": 992,
+        "guru_s1": 26570,
+        "rombel": 16878,
+        "rk_total": 17137,
+        "rk_baik": 5867,
+        "rk_rusak_ringan": 4370,
+        "rk_rusak_sedang": 4196,
+        "rk_rusak_berat": 2704,
+        "putus_sekolah": 784,
+        "mengulang": 1643
+      },
+      "rekomendasi": [
+        {
+          "aspek": "Ruang kelas",
+          "jenis": "Rehabilitasi ruang kelas rusak berat",
+          "alasan": "15,8% ruang kelas rusak berat (nasional 10,5%)",
+          "kebutuhan": 2704,
+          "satuan": "ruang kelas"
+        },
+        {
+          "aspek": "Ruang kelas",
+          "jenis": "Perawatan ruang kelas rusak ringan dan sedang",
+          "alasan": "Ruang kelas baik 34,2% (nasional 40,8%)",
+          "kebutuhan": 8566,
+          "satuan": "ruang kelas"
+        },
+        {
+          "aspek": "Guru",
+          "jenis": "Peningkatan kualifikasi guru ke S1",
+          "alasan": "Guru minimal S1 96,4% (nasional 96,8%)",
+          "kebutuhan": 992,
+          "satuan": "guru"
+        },
+        {
+          "aspek": "Siswa",
+          "jenis": "Pendampingan siswa rawan putus sekolah",
+          "alasan": "2,67 putus sekolah per 1.000 siswa (nasional 1,87)",
+          "kebutuhan": 784,
+          "satuan": "siswa"
+        }
+      ]
+    },
+    {
+      "provinsi": "Prov. Sumatera Selatan",
+      "nama": "Sumatera Selatan",
+      "ibukota": "Palembang",
+      "lat": -2.9761,
+      "lon": 104.7754,
+      "cluster": "Perlu Perhatian",
+      "IKI": 32.4,
+      "peringkat": 14,
+      "fokus": "Ruang kelas dan guru",
+      "indikator": {
+        "P_RK_Baik": 40.0115,
+        "P_RK_RusakBerat": 9.1757,
+        "Rasio_RK_Rombel": 0.9428,
+        "P_Guru_S1": 96.4544,
+        "Rasio_Siswa_Guru": 14.4049,
+        "APS_1000": 2.2403,
+        "AM_1000": 7.3344
+      },
+      "absolut": {
+        "sekolah": 4719,
+        "siswa": 882011,
+        "guru_total": 61230,
+        "guru_kurang_s1": 2171,
+        "guru_s1": 59059,
+        "rombel": 40713,
+        "rk_total": 38384,
+        "rk_baik": 15358,
+        "rk_rusak_ringan": 10839,
+        "rk_rusak_sedang": 8665,
+        "rk_rusak_berat": 3522,
+        "putus_sekolah": 1976,
+        "mengulang": 6469
+      },
+      "rekomendasi": [
+        {
+          "aspek": "Ruang kelas",
+          "jenis": "Pembangunan ruang kelas baru",
+          "alasan": "Hanya 0,94 ruang kelas per rombel sehingga ada rombel tanpa ruang kelas sendiri",
+          "kebutuhan": 2329,
+          "satuan": "ruang kelas"
+        },
+        {
+          "aspek": "Ruang kelas",
+          "jenis": "Perawatan ruang kelas rusak ringan dan sedang",
+          "alasan": "Ruang kelas baik 40,0% (nasional 40,8%)",
+          "kebutuhan": 19504,
+          "satuan": "ruang kelas"
+        },
+        {
+          "aspek": "Guru",
+          "jenis": "Peningkatan kualifikasi guru ke S1",
+          "alasan": "Guru minimal S1 96,5% (nasional 96,8%)",
+          "kebutuhan": 2171,
+          "satuan": "guru"
+        },
+        {
+          "aspek": "Siswa",
+          "jenis": "Pendampingan siswa rawan putus sekolah",
+          "alasan": "2,24 putus sekolah per 1.000 siswa (nasional 1,87)",
+          "kebutuhan": 1976,
+          "satuan": "siswa"
+        }
+      ]
+    },
+    {
+      "provinsi": "Prov. Lampung",
+      "nama": "Lampung",
+      "ibukota": "Bandar Lampung",
+      "lat": -5.3971,
+      "lon": 105.2668,
+      "cluster": "Perlu Perhatian",
+      "IKI": 31.3,
+      "peringkat": 15,
+      "fokus": "Ruang kelas dan guru",
+      "indikator": {
+        "P_RK_Baik": 35.7158,
+        "P_RK_RusakBerat": 10.2135,
+        "Rasio_RK_Rombel": 0.9919,
+        "P_Guru_S1": 96.3559,
+        "Rasio_Siswa_Guru": 13.8897,
+        "APS_1000": 1.0427,
+        "AM_1000": 3.0192
+      },
+      "absolut": {
+        "sekolah": 4726,
+        "siswa": 798892,
+        "guru_total": 57517,
+        "guru_kurang_s1": 2096,
+        "guru_s1": 55421,
+        "rombel": 38340,
+        "rk_total": 38028,
+        "rk_baik": 13582,
+        "rk_rusak_ringan": 11111,
+        "rk_rusak_sedang": 9451,
+        "rk_rusak_berat": 3884,
+        "putus_sekolah": 833,
+        "mengulang": 2412
+      },
+      "rekomendasi": [
+        {
+          "aspek": "Ruang kelas",
+          "jenis": "Pembangunan ruang kelas baru",
+          "alasan": "Hanya 0,99 ruang kelas per rombel sehingga ada rombel tanpa ruang kelas sendiri",
+          "kebutuhan": 312,
+          "satuan": "ruang kelas"
+        },
+        {
+          "aspek": "Ruang kelas",
+          "jenis": "Perawatan ruang kelas rusak ringan dan sedang",
+          "alasan": "Ruang kelas baik 35,7% (nasional 40,8%)",
+          "kebutuhan": 20562,
+          "satuan": "ruang kelas"
+        },
+        {
+          "aspek": "Guru",
+          "jenis": "Peningkatan kualifikasi guru ke S1",
+          "alasan": "Guru minimal S1 96,4% (nasional 96,8%)",
+          "kebutuhan": 2096,
+          "satuan": "guru"
+        }
+      ]
+    },
+    {
+      "provinsi": "Prov. Sulawesi Selatan",
+      "nama": "Sulawesi Selatan",
+      "ibukota": "Makassar",
+      "lat": -5.1477,
+      "lon": 119.4327,
+      "cluster": "Perlu Perhatian",
+      "IKI": 30.8,
+      "peringkat": 16,
+      "fokus": "Ruang kelas",
+      "indikator": {
+        "P_RK_Baik": 34.1452,
+        "P_RK_RusakBerat": 12.6974,
+        "Rasio_RK_Rombel": 1.0076,
+        "P_Guru_S1": 97.7111,
+        "Rasio_Siswa_Guru": 12.5011,
+        "APS_1000": 1.8264,
+        "AM_1000": 3.7366
+      },
+      "absolut": {
+        "sekolah": 6434,
+        "siswa": 883153,
+        "guru_total": 70646,
+        "guru_kurang_s1": 1617,
+        "guru_s1": 69029,
+        "rombel": 46819,
+        "rk_total": 47175,
+        "rk_baik": 16108,
+        "rk_rusak_ringan": 11949,
+        "rk_rusak_sedang": 13128,
+        "rk_rusak_berat": 5990,
+        "putus_sekolah": 1613,
+        "mengulang": 3300
+      },
+      "rekomendasi": [
+        {
+          "aspek": "Ruang kelas",
+          "jenis": "Rehabilitasi ruang kelas rusak berat",
+          "alasan": "12,7% ruang kelas rusak berat (nasional 10,5%)",
+          "kebutuhan": 5990,
+          "satuan": "ruang kelas"
+        },
+        {
+          "aspek": "Ruang kelas",
+          "jenis": "Perawatan ruang kelas rusak ringan dan sedang",
+          "alasan": "Ruang kelas baik 34,1% (nasional 40,8%)",
+          "kebutuhan": 25077,
+          "satuan": "ruang kelas"
+        }
+      ]
+    },
+    {
+      "provinsi": "Prov. Kalimantan Utara",
+      "nama": "Kalimantan Utara",
+      "ibukota": "Tanjung Selor",
+      "lat": 2.8375,
+      "lon": 117.3653,
+      "cluster": "Perlu Perhatian",
+      "IKI": 29.9,
+      "peringkat": 17,
+      "fokus": "Ruang kelas",
+      "indikator": {
+        "P_RK_Baik": 49.4742,
+        "P_RK_RusakBerat": 14.5719,
+        "Rasio_RK_Rombel": 0.9645,
+        "P_Guru_S1": 97.2977,
+        "Rasio_Siswa_Guru": 12.8482,
+        "APS_1000": 2.3536,
+        "AM_1000": 4.557
+      },
+      "absolut": {
+        "sekolah": 485,
+        "siswa": 79877,
+        "guru_total": 6217,
+        "guru_kurang_s1": 168,
+        "guru_s1": 6049,
+        "rombel": 4141,
+        "rk_total": 3994,
+        "rk_baik": 1976,
+        "rk_rusak_ringan": 887,
+        "rk_rusak_sedang": 549,
+        "rk_rusak_berat": 582,
+        "putus_sekolah": 188,
+        "mengulang": 364
+      },
+      "rekomendasi": [
+        {
+          "aspek": "Ruang kelas",
+          "jenis": "Rehabilitasi ruang kelas rusak berat",
+          "alasan": "14,6% ruang kelas rusak berat (nasional 10,5%)",
+          "kebutuhan": 582,
+          "satuan": "ruang kelas"
+        },
+        {
+          "aspek": "Ruang kelas",
+          "jenis": "Pembangunan ruang kelas baru",
+          "alasan": "Hanya 0,96 ruang kelas per rombel sehingga ada rombel tanpa ruang kelas sendiri",
+          "kebutuhan": 147,
+          "satuan": "ruang kelas"
+        },
+        {
+          "aspek": "Siswa",
+          "jenis": "Pendampingan siswa rawan putus sekolah",
+          "alasan": "2,35 putus sekolah per 1.000 siswa (nasional 1,87)",
+          "kebutuhan": 188,
+          "satuan": "siswa"
+        }
+      ]
+    },
+    {
+      "provinsi": "Prov. Jambi",
+      "nama": "Jambi",
+      "ibukota": "Jambi",
+      "lat": -1.6101,
+      "lon": 103.6131,
+      "cluster": "Perlu Perhatian",
+      "IKI": 29.8,
+      "peringkat": 18,
+      "fokus": "Ruang kelas dan guru",
+      "indikator": {
+        "P_RK_Baik": 34.7683,
+        "P_RK_RusakBerat": 12.0525,
+        "Rasio_RK_Rombel": 1.0429,
+        "P_Guru_S1": 95.7324,
+        "Rasio_Siswa_Guru": 13.3655,
+        "APS_1000": 2.2652,
+        "AM_1000": 5.4419
+      },
+      "absolut": {
+        "sekolah": 2464,
+        "siswa": 368620,
+        "guru_total": 27580,
+        "guru_kurang_s1": 1177,
+        "guru_s1": 26403,
+        "rombel": 18911,
+        "rk_total": 19722,
+        "rk_baik": 6857,
+        "rk_rusak_ringan": 5787,
+        "rk_rusak_sedang": 4701,
+        "rk_rusak_berat": 2377,
+        "putus_sekolah": 835,
+        "mengulang": 2006
+      },
+      "rekomendasi": [
+        {
+          "aspek": "Ruang kelas",
+          "jenis": "Rehabilitasi ruang kelas rusak berat",
+          "alasan": "12,1% ruang kelas rusak berat (nasional 10,5%)",
+          "kebutuhan": 2377,
+          "satuan": "ruang kelas"
+        },
+        {
+          "aspek": "Ruang kelas",
+          "jenis": "Perawatan ruang kelas rusak ringan dan sedang",
+          "alasan": "Ruang kelas baik 34,8% (nasional 40,8%)",
+          "kebutuhan": 10488,
+          "satuan": "ruang kelas"
+        },
+        {
+          "aspek": "Guru",
+          "jenis": "Peningkatan kualifikasi guru ke S1",
+          "alasan": "Guru minimal S1 95,7% (nasional 96,8%)",
+          "kebutuhan": 1177,
+          "satuan": "guru"
+        },
+        {
+          "aspek": "Siswa",
+          "jenis": "Pendampingan siswa rawan putus sekolah",
+          "alasan": "2,27 putus sekolah per 1.000 siswa (nasional 1,87)",
+          "kebutuhan": 835,
+          "satuan": "siswa"
+        }
+      ]
+    },
+    {
+      "provinsi": "Prov. Sulawesi Tengah",
+      "nama": "Sulawesi Tengah",
+      "ibukota": "Palu",
+      "lat": -0.8917,
+      "lon": 119.8707,
+      "cluster": "Perlu Perhatian",
+      "IKI": 29.2,
+      "peringkat": 19,
+      "fokus": "Ruang kelas dan guru",
+      "indikator": {
+        "P_RK_Baik": 37.4988,
+        "P_RK_RusakBerat": 14.005,
+        "Rasio_RK_Rombel": 1.0661,
+        "P_Guru_S1": 93.0566,
+        "Rasio_Siswa_Guru": 10.9867,
+        "APS_1000": 3.3072,
+        "AM_1000": 9.6174
+      },
+      "absolut": {
+        "sekolah": 2944,
+        "siswa": 312352,
+        "guru_total": 28430,
+        "guru_kurang_s1": 1974,
+        "guru_s1": 26456,
+        "rombel": 19335,
+        "rk_total": 20614,
+        "rk_baik": 7730,
+        "rk_rusak_ringan": 5247,
+        "rk_rusak_sedang": 4750,
+        "rk_rusak_berat": 2887,
+        "putus_sekolah": 1033,
+        "mengulang": 3004
+      },
+      "rekomendasi": [
+        {
+          "aspek": "Ruang kelas",
+          "jenis": "Rehabilitasi ruang kelas rusak berat",
+          "alasan": "14,0% ruang kelas rusak berat (nasional 10,5%)",
+          "kebutuhan": 2887,
+          "satuan": "ruang kelas"
+        },
+        {
+          "aspek": "Ruang kelas",
+          "jenis": "Perawatan ruang kelas rusak ringan dan sedang",
+          "alasan": "Ruang kelas baik 37,5% (nasional 40,8%)",
+          "kebutuhan": 9997,
+          "satuan": "ruang kelas"
+        },
+        {
+          "aspek": "Guru",
+          "jenis": "Peningkatan kualifikasi guru ke S1",
+          "alasan": "Guru minimal S1 93,1% (nasional 96,8%)",
+          "kebutuhan": 1974,
+          "satuan": "guru"
+        },
+        {
+          "aspek": "Siswa",
+          "jenis": "Pendampingan siswa rawan putus sekolah",
+          "alasan": "3,31 putus sekolah per 1.000 siswa (nasional 1,87)",
+          "kebutuhan": 1033,
+          "satuan": "siswa"
+        }
+      ]
+    },
+    {
+      "provinsi": "Prov. Riau",
+      "nama": "Riau",
+      "ibukota": "Pekanbaru",
+      "lat": 0.5071,
+      "lon": 101.4478,
+      "cluster": "Perlu Perhatian",
+      "IKI": 28.4,
+      "peringkat": 20,
+      "fokus": "Ruang kelas dan guru",
+      "indikator": {
+        "P_RK_Baik": 45.7154,
+        "P_RK_RusakBerat": 10.6693,
+        "Rasio_RK_Rombel": 0.9925,
+        "P_Guru_S1": 95.7848,
+        "Rasio_Siswa_Guru": 14.7851,
+        "APS_1000": 1.7873,
+        "AM_1000": 5.7251
+      },
+      "absolut": {
+        "sekolah": 3815,
+        "siswa": 776574,
+        "guru_total": 52524,
+        "guru_kurang_s1": 2214,
+        "guru_s1": 50310,
+        "rombel": 35120,
+        "rk_total": 34857,
+        "rk_baik": 15935,
+        "rk_rusak_ringan": 8745,
+        "rk_rusak_sedang": 6458,
+        "rk_rusak_berat": 3719,
+        "putus_sekolah": 1388,
+        "mengulang": 4446
+      },
+      "rekomendasi": [
+        {
+          "aspek": "Ruang kelas",
+          "jenis": "Rehabilitasi ruang kelas rusak berat",
+          "alasan": "10,7% ruang kelas rusak berat (nasional 10,5%)",
+          "kebutuhan": 3719,
+          "satuan": "ruang kelas"
+        },
+        {
+          "aspek": "Ruang kelas",
+          "jenis": "Pembangunan ruang kelas baru",
+          "alasan": "Hanya 0,99 ruang kelas per rombel sehingga ada rombel tanpa ruang kelas sendiri",
+          "kebutuhan": 263,
+          "satuan": "ruang kelas"
+        },
+        {
+          "aspek": "Guru",
+          "jenis": "Peningkatan kualifikasi guru ke S1",
+          "alasan": "Guru minimal S1 95,8% (nasional 96,8%)",
+          "kebutuhan": 2214,
+          "satuan": "guru"
+        }
+      ]
+    },
+    {
+      "provinsi": "Prov. Nusa Tenggara Timur",
+      "nama": "Nusa Tenggara Timur",
+      "ibukota": "Kupang",
+      "lat": -10.1772,
+      "lon": 123.607,
+      "cluster": "Perlu Perhatian",
+      "IKI": 28.3,
+      "peringkat": 21,
+      "fokus": "Ruang kelas dan guru",
+      "indikator": {
+        "P_RK_Baik": 31.0641,
+        "P_RK_RusakBerat": 16.0998,
+        "Rasio_RK_Rombel": 1.1263,
+        "P_Guru_S1": 95.5613,
+        "Rasio_Siswa_Guru": 11.978,
+        "APS_1000": 4.1776,
+        "AM_1000": 13.398
+      },
+      "absolut": {
+        "sekolah": 5225,
+        "siswa": 663307,
+        "guru_total": 55377,
+        "guru_kurang_s1": 2458,
+        "guru_s1": 52919,
+        "rombel": 36988,
+        "rk_total": 41659,
+        "rk_baik": 12941,
+        "rk_rusak_ringan": 11971,
+        "rk_rusak_sedang": 10040,
+        "rk_rusak_berat": 6707,
+        "putus_sekolah": 2771,
+        "mengulang": 8887
+      },
+      "rekomendasi": [
+        {
+          "aspek": "Ruang kelas",
+          "jenis": "Rehabilitasi ruang kelas rusak berat",
+          "alasan": "16,1% ruang kelas rusak berat (nasional 10,5%)",
+          "kebutuhan": 6707,
+          "satuan": "ruang kelas"
+        },
+        {
+          "aspek": "Ruang kelas",
+          "jenis": "Perawatan ruang kelas rusak ringan dan sedang",
+          "alasan": "Ruang kelas baik 31,1% (nasional 40,8%)",
+          "kebutuhan": 22011,
+          "satuan": "ruang kelas"
+        },
+        {
+          "aspek": "Guru",
+          "jenis": "Peningkatan kualifikasi guru ke S1",
+          "alasan": "Guru minimal S1 95,6% (nasional 96,8%)",
+          "kebutuhan": 2458,
+          "satuan": "guru"
+        },
+        {
+          "aspek": "Siswa",
+          "jenis": "Pendampingan siswa rawan putus sekolah",
+          "alasan": "4,18 putus sekolah per 1.000 siswa (nasional 1,87)",
+          "kebutuhan": 2771,
+          "satuan": "siswa"
+        }
+      ]
+    },
+    {
+      "provinsi": "Prov. Nusa Tenggara Barat",
+      "nama": "Nusa Tenggara Barat",
+      "ibukota": "Mataram",
+      "lat": -8.5833,
+      "lon": 116.1167,
+      "cluster": "Perlu Perhatian",
+      "IKI": 26.4,
+      "peringkat": 22,
+      "fokus": "Ruang kelas",
+      "indikator": {
+        "P_RK_Baik": 33.1561,
+        "P_RK_RusakBerat": 6.4653,
+        "Rasio_RK_Rombel": 0.9749,
+        "P_Guru_S1": 97.1024,
+        "Rasio_Siswa_Guru": 11.6682,
+        "APS_1000": 2.4092,
+        "AM_1000": 2.9281
+      },
+      "absolut": {
+        "sekolah": 3330,
+        "siswa": 512620,
+        "guru_total": 43933,
+        "guru_kurang_s1": 1273,
+        "guru_s1": 42660,
+        "rombel": 24116,
+        "rk_total": 23510,
+        "rk_baik": 7795,
+        "rk_rusak_ringan": 7818,
+        "rk_rusak_sedang": 6377,
+        "rk_rusak_berat": 1520,
+        "putus_sekolah": 1235,
+        "mengulang": 1501
+      },
+      "rekomendasi": [
+        {
+          "aspek": "Ruang kelas",
+          "jenis": "Pembangunan ruang kelas baru",
+          "alasan": "Hanya 0,97 ruang kelas per rombel sehingga ada rombel tanpa ruang kelas sendiri",
+          "kebutuhan": 606,
+          "satuan": "ruang kelas"
+        },
+        {
+          "aspek": "Ruang kelas",
+          "jenis": "Perawatan ruang kelas rusak ringan dan sedang",
+          "alasan": "Ruang kelas baik 33,2% (nasional 40,8%)",
+          "kebutuhan": 14195,
+          "satuan": "ruang kelas"
+        },
+        {
+          "aspek": "Siswa",
+          "jenis": "Pendampingan siswa rawan putus sekolah",
+          "alasan": "2,41 putus sekolah per 1.000 siswa (nasional 1,87)",
+          "kebutuhan": 1235,
+          "satuan": "siswa"
+        }
+      ]
+    },
+    {
+      "provinsi": "Prov. Sulawesi Utara",
+      "nama": "Sulawesi Utara",
+      "ibukota": "Manado",
+      "lat": 1.4748,
+      "lon": 124.8421,
+      "cluster": "Perlu Perhatian",
+      "IKI": 25.0,
+      "peringkat": 23,
+      "fokus": "Ruang kelas dan guru",
+      "indikator": {
+        "P_RK_Baik": 41.6667,
+        "P_RK_RusakBerat": 12.8164,
+        "Rasio_RK_Rombel": 1.0437,
+        "P_Guru_S1": 95.6451,
+        "Rasio_Siswa_Guru": 11.0937,
+        "APS_1000": 1.9879,
+        "AM_1000": 3.3269
+      },
+      "absolut": {
+        "sekolah": 2209,
+        "siswa": 218823,
+        "guru_total": 19725,
+        "guru_kurang_s1": 859,
+        "guru_s1": 18866,
+        "rombel": 14384,
+        "rk_total": 15012,
+        "rk_baik": 6255,
+        "rk_rusak_ringan": 3707,
+        "rk_rusak_sedang": 3126,
+        "rk_rusak_berat": 1924,
+        "putus_sekolah": 435,
+        "mengulang": 728
+      },
+      "rekomendasi": [
+        {
+          "aspek": "Ruang kelas",
+          "jenis": "Rehabilitasi ruang kelas rusak berat",
+          "alasan": "12,8% ruang kelas rusak berat (nasional 10,5%)",
+          "kebutuhan": 1924,
+          "satuan": "ruang kelas"
+        },
+        {
+          "aspek": "Guru",
+          "jenis": "Peningkatan kualifikasi guru ke S1",
+          "alasan": "Guru minimal S1 95,6% (nasional 96,8%)",
+          "kebutuhan": 859,
+          "satuan": "guru"
+        },
+        {
+          "aspek": "Siswa",
+          "jenis": "Pendampingan siswa rawan putus sekolah",
+          "alasan": "1,99 putus sekolah per 1.000 siswa (nasional 1,87)",
+          "kebutuhan": 435,
+          "satuan": "siswa"
+        }
+      ]
+    },
+    {
+      "provinsi": "Prov. Jawa Tengah",
+      "nama": "Jawa Tengah",
+      "ibukota": "Semarang",
+      "lat": -6.9667,
+      "lon": 110.4167,
+      "cluster": "Perlu Perhatian",
+      "IKI": 24.4,
+      "peringkat": 24,
+      "fokus": "Ruang kelas",
+      "indikator": {
+        "P_RK_Baik": 38.3304,
+        "P_RK_RusakBerat": 10.1041,
+        "Rasio_RK_Rombel": 1.0465,
+        "P_Guru_S1": 98.6243,
+        "Rasio_Siswa_Guru": 15.2765,
+        "APS_1000": 0.9245,
+        "AM_1000": 2.6624
+      },
+      "absolut": {
+        "sekolah": 18618,
+        "siswa": 2595050,
+        "guru_total": 169872,
+        "guru_kurang_s1": 2337,
+        "guru_s1": 167535,
+        "rombel": 127266,
+        "rk_total": 133184,
+        "rk_baik": 51050,
+        "rk_rusak_ringan": 42356,
+        "rk_rusak_sedang": 26321,
+        "rk_rusak_berat": 13457,
+        "putus_sekolah": 2399,
+        "mengulang": 6909
+      },
+      "rekomendasi": [
+        {
+          "aspek": "Ruang kelas",
+          "jenis": "Perawatan ruang kelas rusak ringan dan sedang",
+          "alasan": "Ruang kelas baik 38,3% (nasional 40,8%)",
+          "kebutuhan": 68677,
+          "satuan": "ruang kelas"
+        }
+      ]
+    },
+    {
+      "provinsi": "Prov. Kepulauan Bangka Belitung",
+      "nama": "Kepulauan Bangka Belitung",
+      "ibukota": "Pangkalpinang",
+      "lat": -2.1291,
+      "lon": 106.109,
+      "cluster": "Perlu Perhatian",
+      "IKI": 24.3,
+      "peringkat": 25,
+      "fokus": "Ruang kelas",
+      "indikator": {
+        "P_RK_Baik": 45.1952,
+        "P_RK_RusakBerat": 14.0915,
+        "Rasio_RK_Rombel": 1.0883,
+        "P_Guru_S1": 97.9744,
+        "Rasio_Siswa_Guru": 16.5425,
+        "APS_1000": 2.0531,
+        "AM_1000": 7.4334
+      },
+      "absolut": {
+        "sekolah": 833,
+        "siswa": 161703,
+        "guru_total": 9775,
+        "guru_kurang_s1": 198,
+        "guru_s1": 9577,
+        "rombel": 6827,
+        "rk_total": 7430,
+        "rk_baik": 3358,
+        "rk_rusak_ringan": 1740,
+        "rk_rusak_sedang": 1285,
+        "rk_rusak_berat": 1047,
+        "putus_sekolah": 332,
+        "mengulang": 1202
+      },
+      "rekomendasi": [
+        {
+          "aspek": "Ruang kelas",
+          "jenis": "Rehabilitasi ruang kelas rusak berat",
+          "alasan": "14,1% ruang kelas rusak berat (nasional 10,5%)",
+          "kebutuhan": 1047,
+          "satuan": "ruang kelas"
+        },
+        {
+          "aspek": "Siswa",
+          "jenis": "Pendampingan siswa rawan putus sekolah",
+          "alasan": "2,05 putus sekolah per 1.000 siswa (nasional 1,87)",
+          "kebutuhan": 332,
+          "satuan": "siswa"
+        }
+      ]
+    },
+    {
+      "provinsi": "Prov. Kalimantan Tengah",
+      "nama": "Kalimantan Tengah",
+      "ibukota": "Palangka Raya",
+      "lat": -2.2161,
+      "lon": 113.9135,
+      "cluster": "Perlu Perhatian",
+      "IKI": 24.2,
+      "peringkat": 26,
+      "fokus": "Ruang kelas dan guru",
+      "indikator": {
+        "P_RK_Baik": 36.4812,
+        "P_RK_RusakBerat": 11.3053,
+        "Rasio_RK_Rombel": 1.0443,
+        "P_Guru_S1": 96.6969,
+        "Rasio_Siswa_Guru": 10.6788,
+        "APS_1000": 2.4419,
+        "AM_1000": 10.1512
+      },
+      "absolut": {
+        "sekolah": 2650,
+        "siswa": 276421,
+        "guru_total": 25885,
+        "guru_kurang_s1": 855,
+        "guru_s1": 25030,
+        "rombel": 17694,
+        "rk_total": 18478,
+        "rk_baik": 6741,
+        "rk_rusak_ringan": 5247,
+        "rk_rusak_sedang": 4401,
+        "rk_rusak_berat": 2089,
+        "putus_sekolah": 675,
+        "mengulang": 2806
+      },
+      "rekomendasi": [
+        {
+          "aspek": "Ruang kelas",
+          "jenis": "Rehabilitasi ruang kelas rusak berat",
+          "alasan": "11,3% ruang kelas rusak berat (nasional 10,5%)",
+          "kebutuhan": 2089,
+          "satuan": "ruang kelas"
+        },
+        {
+          "aspek": "Ruang kelas",
+          "jenis": "Perawatan ruang kelas rusak ringan dan sedang",
+          "alasan": "Ruang kelas baik 36,5% (nasional 40,8%)",
+          "kebutuhan": 9648,
+          "satuan": "ruang kelas"
+        },
+        {
+          "aspek": "Guru",
+          "jenis": "Peningkatan kualifikasi guru ke S1",
+          "alasan": "Guru minimal S1 96,7% (nasional 96,8%)",
+          "kebutuhan": 855,
+          "satuan": "guru"
+        },
+        {
+          "aspek": "Siswa",
+          "jenis": "Pendampingan siswa rawan putus sekolah",
+          "alasan": "2,44 putus sekolah per 1.000 siswa (nasional 1,87)",
+          "kebutuhan": 675,
+          "satuan": "siswa"
+        }
+      ]
+    },
+    {
+      "provinsi": "Prov. Sumatera Barat",
+      "nama": "Sumatera Barat",
+      "ibukota": "Padang",
+      "lat": -0.9471,
+      "lon": 100.4172,
+      "cluster": "Perlu Perhatian",
+      "IKI": 24.1,
+      "peringkat": 27,
+      "fokus": "Ruang kelas",
+      "indikator": {
+        "P_RK_Baik": 37.0978,
+        "P_RK_RusakBerat": 10.9793,
+        "Rasio_RK_Rombel": 1.0415,
+        "P_Guru_S1": 97.8746,
+        "Rasio_Siswa_Guru": 12.3189,
+        "APS_1000": 1.4484,
+        "AM_1000": 7.8381
+      },
+      "absolut": {
+        "sekolah": 4206,
+        "siswa": 592365,
+        "guru_total": 48086,
+        "guru_kurang_s1": 1022,
+        "guru_s1": 47064,
+        "rombel": 31481,
+        "rk_total": 32789,
+        "rk_baik": 12164,
+        "rk_rusak_ringan": 9121,
+        "rk_rusak_sedang": 7904,
+        "rk_rusak_berat": 3600,
+        "putus_sekolah": 858,
+        "mengulang": 4643
+      },
+      "rekomendasi": [
+        {
+          "aspek": "Ruang kelas",
+          "jenis": "Rehabilitasi ruang kelas rusak berat",
+          "alasan": "11,0% ruang kelas rusak berat (nasional 10,5%)",
+          "kebutuhan": 3600,
+          "satuan": "ruang kelas"
+        },
+        {
+          "aspek": "Ruang kelas",
+          "jenis": "Perawatan ruang kelas rusak ringan dan sedang",
+          "alasan": "Ruang kelas baik 37,1% (nasional 40,8%)",
+          "kebutuhan": 17025,
+          "satuan": "ruang kelas"
+        }
+      ]
+    },
+    {
+      "provinsi": "Prov. Aceh",
+      "nama": "Aceh",
+      "ibukota": "Banda Aceh",
+      "lat": 5.5483,
+      "lon": 95.3238,
+      "cluster": "Perlu Perhatian",
+      "IKI": 23.9,
+      "peringkat": 28,
+      "fokus": "Ruang kelas dan guru",
+      "indikator": {
+        "P_RK_Baik": 38.0855,
+        "P_RK_RusakBerat": 11.5879,
+        "Rasio_RK_Rombel": 1.0431,
+        "P_Guru_S1": 95.8387,
+        "Rasio_Siswa_Guru": 9.8858,
+        "APS_1000": 1.8475,
+        "AM_1000": 2.8702
+      },
+      "absolut": {
+        "sekolah": 3532,
+        "siswa": 489863,
+        "guru_total": 49552,
+        "guru_kurang_s1": 2062,
+        "guru_s1": 47490,
+        "rombel": 25829,
+        "rk_total": 26942,
+        "rk_baik": 10261,
+        "rk_rusak_ringan": 7483,
+        "rk_rusak_sedang": 6076,
+        "rk_rusak_berat": 3122,
+        "putus_sekolah": 905,
+        "mengulang": 1406
+      },
+      "rekomendasi": [
+        {
+          "aspek": "Ruang kelas",
+          "jenis": "Rehabilitasi ruang kelas rusak berat",
+          "alasan": "11,6% ruang kelas rusak berat (nasional 10,5%)",
+          "kebutuhan": 3122,
+          "satuan": "ruang kelas"
+        },
+        {
+          "aspek": "Ruang kelas",
+          "jenis": "Perawatan ruang kelas rusak ringan dan sedang",
+          "alasan": "Ruang kelas baik 38,1% (nasional 40,8%)",
+          "kebutuhan": 13559,
+          "satuan": "ruang kelas"
+        },
+        {
+          "aspek": "Guru",
+          "jenis": "Peningkatan kualifikasi guru ke S1",
+          "alasan": "Guru minimal S1 95,8% (nasional 96,8%)",
+          "kebutuhan": 2062,
+          "satuan": "guru"
+        }
+      ]
+    },
+    {
+      "provinsi": "Prov. Sumatera Utara",
+      "nama": "Sumatera Utara",
+      "ibukota": "Medan",
+      "lat": 3.5952,
+      "lon": 98.6722,
+      "cluster": "Perlu Perhatian",
+      "IKI": 23.5,
+      "peringkat": 29,
+      "fokus": "Ruang kelas",
+      "indikator": {
+        "P_RK_Baik": 42.5941,
+        "P_RK_RusakBerat": 11.8351,
+        "Rasio_RK_Rombel": 1.0562,
+        "P_Guru_S1": 97.0691,
+        "Rasio_Siswa_Guru": 13.6263,
+        "APS_1000": 2.8797,
+        "AM_1000": 3.2116
+      },
+      "absolut": {
+        "sekolah": 9751,
+        "siswa": 1524481,
+        "guru_total": 111878,
+        "guru_kurang_s1": 3279,
+        "guru_s1": 108599,
+        "rombel": 74970,
+        "rk_total": 79180,
+        "rk_baik": 33726,
+        "rk_rusak_ringan": 21203,
+        "rk_rusak_sedang": 14880,
+        "rk_rusak_berat": 9371,
+        "putus_sekolah": 4390,
+        "mengulang": 4896
+      },
+      "rekomendasi": [
+        {
+          "aspek": "Ruang kelas",
+          "jenis": "Rehabilitasi ruang kelas rusak berat",
+          "alasan": "11,8% ruang kelas rusak berat (nasional 10,5%)",
+          "kebutuhan": 9371,
+          "satuan": "ruang kelas"
+        },
+        {
+          "aspek": "Siswa",
+          "jenis": "Pendampingan siswa rawan putus sekolah",
+          "alasan": "2,88 putus sekolah per 1.000 siswa (nasional 1,87)",
+          "kebutuhan": 4390,
+          "satuan": "siswa"
+        }
+      ]
+    },
+    {
+      "provinsi": "Prov. Kalimantan Timur",
+      "nama": "Kalimantan Timur",
+      "ibukota": "Samarinda",
+      "lat": -0.5022,
+      "lon": 117.1536,
+      "cluster": "Relatif Layak",
+      "IKI": 23.2,
+      "peringkat": 30,
+      "fokus": "Ruang kelas",
+      "indikator": {
+        "P_RK_Baik": 53.965,
+        "P_RK_RusakBerat": 8.3482,
+        "Rasio_RK_Rombel": 0.9649,
+        "P_Guru_S1": 97.4296,
+        "Rasio_Siswa_Guru": 15.8795,
+        "APS_1000": 1.5949,
+        "AM_1000": 4.9181
+      },
+      "absolut": {
+        "sekolah": 1929,
+        "siswa": 419472,
+        "guru_total": 26416,
+        "guru_kurang_s1": 679,
+        "guru_s1": 25737,
+        "rombel": 18585,
+        "rk_total": 17932,
+        "rk_baik": 9677,
+        "rk_rusak_ringan": 4432,
+        "rk_rusak_sedang": 2326,
+        "rk_rusak_berat": 1497,
+        "putus_sekolah": 669,
+        "mengulang": 2063
+      },
+      "rekomendasi": [
+        {
+          "aspek": "Ruang kelas",
+          "jenis": "Pembangunan ruang kelas baru",
+          "alasan": "Hanya 0,96 ruang kelas per rombel sehingga ada rombel tanpa ruang kelas sendiri",
+          "kebutuhan": 653,
+          "satuan": "ruang kelas"
+        }
+      ]
+    },
+    {
+      "provinsi": "Prov. Jawa Timur",
+      "nama": "Jawa Timur",
+      "ibukota": "Surabaya",
+      "lat": -7.2575,
+      "lon": 112.7521,
+      "cluster": "Perlu Perhatian",
+      "IKI": 22.0,
+      "peringkat": 31,
+      "fokus": "Pemeliharaan",
+      "indikator": {
+        "P_RK_Baik": 41.8592,
+        "P_RK_RusakBerat": 10.2645,
+        "Rasio_RK_Rombel": 1.0405,
+        "P_Guru_S1": 98.3916,
+        "Rasio_Siswa_Guru": 13.7985,
+        "APS_1000": 1.3146,
+        "AM_1000": 1.8547
+      },
+      "absolut": {
+        "sekolah": 18980,
+        "siswa": 2530849,
+        "guru_total": 183415,
+        "guru_kurang_s1": 2950,
+        "guru_s1": 180465,
+        "rombel": 134724,
+        "rk_total": 140182,
+        "rk_baik": 58679,
+        "rk_rusak_ringan": 42896,
+        "rk_rusak_sedang": 24218,
+        "rk_rusak_berat": 14389,
+        "putus_sekolah": 3327,
+        "mengulang": 4694
+      },
+      "rekomendasi": []
+    },
+    {
+      "provinsi": "Prov. Kepulauan Riau",
+      "nama": "Kepulauan Riau",
+      "ibukota": "Tanjungpinang",
+      "lat": 0.9186,
+      "lon": 104.4554,
+      "cluster": "Relatif Layak",
+      "IKI": 19.1,
+      "peringkat": 32,
+      "fokus": "Ruang kelas dan guru",
+      "indikator": {
+        "P_RK_Baik": 62.3547,
+        "P_RK_RusakBerat": 6.8696,
+        "Rasio_RK_Rombel": 0.9586,
+        "P_Guru_S1": 96.0297,
+        "Rasio_Siswa_Guru": 15.7462,
+        "APS_1000": 1.6942,
+        "AM_1000": 2.8647
+      },
+      "absolut": {
+        "sekolah": 982,
+        "siswa": 227249,
+        "guru_total": 14432,
+        "guru_kurang_s1": 573,
+        "guru_s1": 13859,
+        "rombel": 9871,
+        "rk_total": 9462,
+        "rk_baik": 5900,
+        "rk_rusak_ringan": 2050,
+        "rk_rusak_sedang": 862,
+        "rk_rusak_berat": 650,
+        "putus_sekolah": 385,
+        "mengulang": 651
+      },
+      "rekomendasi": [
+        {
+          "aspek": "Ruang kelas",
+          "jenis": "Pembangunan ruang kelas baru",
+          "alasan": "Hanya 0,96 ruang kelas per rombel sehingga ada rombel tanpa ruang kelas sendiri",
+          "kebutuhan": 409,
+          "satuan": "ruang kelas"
+        },
+        {
+          "aspek": "Guru",
+          "jenis": "Peningkatan kualifikasi guru ke S1",
+          "alasan": "Guru minimal S1 96,0% (nasional 96,8%)",
+          "kebutuhan": 573,
+          "satuan": "guru"
+        }
+      ]
+    },
+    {
+      "provinsi": "Prov. Kalimantan Selatan",
+      "nama": "Kalimantan Selatan",
+      "ibukota": "Banjarbaru",
+      "lat": -3.4425,
+      "lon": 114.8306,
+      "cluster": "Perlu Perhatian",
+      "IKI": 17.2,
+      "peringkat": 33,
+      "fokus": "Pemeliharaan",
+      "indikator": {
+        "P_RK_Baik": 41.4261,
+        "P_RK_RusakBerat": 7.5062,
+        "Rasio_RK_Rombel": 1.0484,
+        "P_Guru_S1": 97.3854,
+        "Rasio_Siswa_Guru": 11.7182,
+        "APS_1000": 1.5063,
+        "AM_1000": 9.0635
+      },
+      "absolut": {
+        "sekolah": 2920,
+        "siswa": 353174,
+        "guru_total": 30139,
+        "guru_kurang_s1": 788,
+        "guru_s1": 29351,
+        "rombel": 20814,
+        "rk_total": 21822,
+        "rk_baik": 9040,
+        "rk_rusak_ringan": 6053,
+        "rk_rusak_sedang": 5091,
+        "rk_rusak_berat": 1638,
+        "putus_sekolah": 532,
+        "mengulang": 3201
+      },
+      "rekomendasi": []
+    },
+    {
+      "provinsi": "Prov. Bali",
+      "nama": "Bali",
+      "ibukota": "Denpasar",
+      "lat": -8.6705,
+      "lon": 115.2126,
+      "cluster": "Relatif Layak",
+      "IKI": 16.8,
+      "peringkat": 34,
+      "fokus": "Pemeliharaan",
+      "indikator": {
+        "P_RK_Baik": 48.9442,
+        "P_RK_RusakBerat": 6.4648,
+        "Rasio_RK_Rombel": 1.0195,
+        "P_Guru_S1": 98.6401,
+        "Rasio_Siswa_Guru": 15.0775,
+        "APS_1000": 0.4666,
+        "AM_1000": 0.477
+      },
+      "absolut": {
+        "sekolah": 2409,
+        "siswa": 383616,
+        "guru_total": 25443,
+        "guru_kurang_s1": 346,
+        "guru_s1": 25097,
+        "rombel": 17327,
+        "rk_total": 17665,
+        "rk_baik": 8646,
+        "rk_rusak_ringan": 4835,
+        "rk_rusak_sedang": 3042,
+        "rk_rusak_berat": 1142,
+        "putus_sekolah": 179,
+        "mengulang": 183
+      },
+      "rekomendasi": []
+    },
+    {
+      "provinsi": "Prov. Bengkulu",
+      "nama": "Bengkulu",
+      "ibukota": "Bengkulu",
+      "lat": -3.7928,
+      "lon": 102.2608,
+      "cluster": "Perlu Perhatian",
+      "IKI": 13.7,
+      "peringkat": 35,
+      "fokus": "Ruang kelas",
+      "indikator": {
+        "P_RK_Baik": 36.236,
+        "P_RK_RusakBerat": 6.1392,
+        "Rasio_RK_Rombel": 1.1049,
+        "P_Guru_S1": 96.9932,
+        "Rasio_Siswa_Guru": 11.5568,
+        "APS_1000": 2.0013,
+        "AM_1000": 6.7378
+      },
+      "absolut": {
+        "sekolah": 1407,
+        "siswa": 194870,
+        "guru_total": 16862,
+        "guru_kurang_s1": 507,
+        "guru_s1": 16355,
+        "rombel": 10570,
+        "rk_total": 11679,
+        "rk_baik": 4232,
+        "rk_rusak_ringan": 3371,
+        "rk_rusak_sedang": 3359,
+        "rk_rusak_berat": 717,
+        "putus_sekolah": 390,
+        "mengulang": 1313
+      },
+      "rekomendasi": [
+        {
+          "aspek": "Ruang kelas",
+          "jenis": "Perawatan ruang kelas rusak ringan dan sedang",
+          "alasan": "Ruang kelas baik 36,2% (nasional 40,8%)",
+          "kebutuhan": 6730,
+          "satuan": "ruang kelas"
+        },
+        {
+          "aspek": "Siswa",
+          "jenis": "Pendampingan siswa rawan putus sekolah",
+          "alasan": "2,00 putus sekolah per 1.000 siswa (nasional 1,87)",
+          "kebutuhan": 390,
+          "satuan": "siswa"
+        }
+      ]
+    },
+    {
+      "provinsi": "Prov. Gorontalo",
+      "nama": "Gorontalo",
+      "ibukota": "Gorontalo",
+      "lat": 0.5435,
+      "lon": 123.0568,
+      "cluster": "Perlu Perhatian",
+      "IKI": 12.5,
+      "peringkat": 36,
+      "fokus": "Pemeliharaan",
+      "indikator": {
+        "P_RK_Baik": 44.9852,
+        "P_RK_RusakBerat": 9.1098,
+        "Rasio_RK_Rombel": 1.1067,
+        "P_Guru_S1": 98.1542,
+        "Rasio_Siswa_Guru": 12.5445,
+        "APS_1000": 4.2385,
+        "AM_1000": 13.3817
+      },
+      "absolut": {
+        "sekolah": 931,
+        "siswa": 108058,
+        "guru_total": 8614,
+        "guru_kurang_s1": 159,
+        "guru_s1": 8455,
+        "rombel": 6090,
+        "rk_total": 6740,
+        "rk_baik": 3032,
+        "rk_rusak_ringan": 1491,
+        "rk_rusak_sedang": 1603,
+        "rk_rusak_berat": 614,
+        "putus_sekolah": 458,
+        "mengulang": 1446
+      },
+      "rekomendasi": [
+        {
+          "aspek": "Siswa",
+          "jenis": "Pendampingan siswa rawan putus sekolah",
+          "alasan": "4,24 putus sekolah per 1.000 siswa (nasional 1,87)",
+          "kebutuhan": 458,
+          "satuan": "siswa"
+        }
+      ]
+    },
+    {
+      "provinsi": "Prov. D.I. Yogyakarta",
+      "nama": "D.I. Yogyakarta",
+      "ibukota": "Yogyakarta",
+      "lat": -7.7956,
+      "lon": 110.3695,
+      "cluster": "Relatif Layak",
+      "IKI": 5.4,
+      "peringkat": 37,
+      "fokus": "Pemeliharaan",
+      "indikator": {
+        "P_RK_Baik": 56.7865,
+        "P_RK_RusakBerat": 3.7871,
+        "Rasio_RK_Rombel": 1.0547,
+        "P_Guru_S1": 98.3779,
+        "Rasio_Siswa_Guru": 13.4652,
+        "APS_1000": 0.2772,
+        "AM_1000": 1.3192
+      },
+      "absolut": {
+        "sekolah": 1846,
+        "siswa": 270610,
+        "guru_total": 20097,
+        "guru_kurang_s1": 326,
+        "guru_s1": 19771,
+        "rombel": 13719,
+        "rk_total": 14470,
+        "rk_baik": 8217,
+        "rk_rusak_ringan": 3878,
+        "rk_rusak_sedang": 1827,
+        "rk_rusak_berat": 548,
+        "putus_sekolah": 75,
+        "mengulang": 357
+      },
+      "rekomendasi": []
+    },
+    {
+      "provinsi": "Prov. D.K.I. Jakarta",
+      "nama": "D.K.I. Jakarta",
+      "ibukota": "Jakarta",
+      "lat": -6.2088,
+      "lon": 106.8456,
+      "cluster": "Relatif Layak",
+      "IKI": 0.0,
+      "peringkat": 38,
+      "fokus": "Pemeliharaan",
+      "indikator": {
+        "P_RK_Baik": 82.4961,
+        "P_RK_RusakBerat": 1.2205,
+        "Rasio_RK_Rombel": 1.0157,
+        "P_Guru_S1": 97.2356,
+        "Rasio_Siswa_Guru": 19.2023,
+        "APS_1000": 1.1488,
+        "AM_1000": 1.589
+      },
+      "absolut": {
+        "sekolah": 2224,
+        "siswa": 756455,
+        "guru_total": 39394,
+        "guru_kurang_s1": 1089,
+        "guru_s1": 38305,
+        "rombel": 27830,
+        "rk_total": 28268,
+        "rk_baik": 23320,
+        "rk_rusak_ringan": 3886,
+        "rk_rusak_sedang": 717,
+        "rk_rusak_berat": 345,
+        "putus_sekolah": 869,
+        "mengulang": 1202
+      },
+      "rekomendasi": []
+    }
+  ]
+}
